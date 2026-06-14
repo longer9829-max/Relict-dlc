@@ -1,0 +1,6 @@
+{
+  "name": "Wero",
+  "description": "Modern full-stack messenger with Telegram-inspired UI, real-time messaging, and multi-user collaboration.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
